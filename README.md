@@ -8,39 +8,62 @@ A lightweight network scanning tool with a futuristic graphical interface. Netwo
 
 ---
 
-## 🚀 Download & Run
+# 🔍 Features
 
-If you just want to use NetworkScanner, you **do not need Python or CustomTkinter**.
+* 📡 Local network discovery
+* 🔎 Nmap-powered scanning
+* 🖥️ Graphical user interface
+* 🌐 IP address information
+* 🔧 MAC address information
+* 🏭 Device/manufacturer information
+* 🟢 Futuristic green and pink interface
+* 🖥️ Standalone Linux executable
+* 🚫 No terminal required when launched from the desktop
 
-Download the `NetworkScanner` executable from this repository.
+---
 
-### Linux / Kali Linux
+# ⚙️ How It Works
 
-After downloading the file, open a terminal in the folder where you downloaded it and run:
+NetworkScanner uses Nmap's ping scan:
 
 ```bash
-chmod +x NetworkScanner
+nmap -sn 192.168.0.0/24
 ```
 
-Then start it with:
+The scan looks for devices that are active on the local network.
+
+The program then displays the discovered devices through the graphical interface.
+
+---
+
+# 👨‍💻 Run From Source
+
+If you want to modify the source code, you will need Python 3 and the required packages.
+
+## Install Nmap
+
+On Debian/Kali-based Linux:
 
 ```bash
-./NetworkScanner
+sudo apt install nmap
 ```
 
-You can also move it to your Desktop:
+## Install CustomTkinter
 
 ```bash
-mv NetworkScanner ~/Desktop/
+pip install customtkinter
 ```
 
-Then run:
+## Run NetworkScanner
+
+From the project directory:
 
 ```bash
-~/Desktop/NetworkScanner
+python network_monitor2.py
 ```
 
 ---
+
 
 # 🖥️ Desktop Icon
 
