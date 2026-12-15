@@ -115,17 +115,17 @@ cat > ~/Desktop/NetworkScanner.desktop <<'EOF'
 [Desktop Entry]
 Version=1.0
 Type=Application
-Name=NetworkScanner
+Name=NetScanner
 Comment=Launch Network Scanner
-Exec=bash -c 'source /home/YOUR-USERNAME/NetworkScanner/venv/bin/activate && python /home/YOUR-USERNAME/NetworkScanner/network_monitor2.py'
-Path=/home/YOUR-USERNAME/NetworkScanner
-Icon=/home/YOUR-USERNAME/NetworkScanner/logo4.png
+Exec=bash -c 'source /home/YOUR-USERNAME/NetScanner/venv/bin/activate && python /home/YOUR-USERNAME/NetScanner/network_monitor2.py'
+Path=/home/YOUR-USERNAME/NetScanner
+Icon=/home/YOUR-USERNAME/NetScanner/logo4.png
 Terminal=false
 Categories=Network;Utility;
 StartupNotify=true
 EOF
-chmod +x ~/Desktop/NetworkScanner.desktop
-gio set ~/Desktop/NetworkScanner.desktop metadata::trusted true
+chmod +x ~/Desktop/NetScanner.desktop
+gio set ~/Desktop/NetScanner.desktop metadata::trusted true
 ```
 
 Replace:
