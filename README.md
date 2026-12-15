@@ -54,13 +54,45 @@ sudo apt install nmap
 pip install customtkinter
 ```
 
-## Run NetworkScanner
+## Running NetworkScanner from the Terminal
 
-From the project directory:
+If you prefer to run NetworkScanner directly from the terminal instead of using the desktop launcher, you must first create and activate a Python virtual environment.
+
+### 1. Open the project directory
+
+```bash
+cd ~/NetworkScanner
+```
+
+### 2. Create a virtual environment
+
+```bash
+python3 -m venv venv
+```
+
+### 3. Activate the environment
+
+```bash
+source venv/bin/activate
+```
+
+### 4. Launch NetworkScanner
 
 ```bash
 python network_monitor2.py
 ```
+
+### 6. Exit the environment
+
+When you are finished, deactivate the virtual environment:
+
+```bash
+deactivate
+```
+
+**Important:** The virtual environment must be activated before running NetworkScanner from the terminal. The desktop launcher handles environment activation automatically.
+
+
 
 ---
 
