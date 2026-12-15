@@ -78,15 +78,22 @@ nano ~/Desktop/NetworkScanner.desktop
 Paste:
 
 ```ini
+mkdir -p ~/Desktop
+cat > ~/Desktop/NetworkScanner.desktop <<'EOF'
 [Desktop Entry]
 Version=1.0
 Type=Application
-Name=Network Scanner
-Comment=Network monitoring and scanning tool
-Exec=/home/YOUR-USERNAME/Desktop/NetworkScanner
+Name=NetworkScanner
+Comment=Launch Network Scanner
+Exec=python3 /home/YOUR-USERNAME/NetworkScanner/network_monitor2.py
+Path=/home/YOUR-USERNAME/NetworkScanner
 Icon=/home/YOUR-USERNAME/NetworkScanner/logo4.png
 Terminal=false
 Categories=Network;Utility;
+StartupNotify=true
+EOF
+chmod +x ~/Desktop/NetworkScanner.desktop
+gio set ~/Desktop/NetworkScanner.desktop metadata::trusted true
 ```
 
 Replace:
@@ -97,19 +104,12 @@ YOUR-USERNAME
 
 with your Linux username.
 
-Copy
+To find your USERNAME type:
 
 ```bash
 whoami
 ```
-
-# 🧰 Built With
-
-* 🐍 Python
-* 🎨 CustomTkinter
-* 🔎 Nmap
-* 📦 PyInstaller
-* 🐧 Linux
+Manually insert your USERNAME into the script above.
 
 ---
 
